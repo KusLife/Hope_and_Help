@@ -17,7 +17,7 @@ export function Header() {
           <nav className="hidden md:flex items-center space-x-8">
             <a href="#features" className="text-gray-600 hover:text-gray-900 transition-colors">Features</a>
             <a href="#how-it-works" className="text-gray-600 hover:text-gray-900 transition-colors">How it Works</a>
-            <a href="#pricing" className="text-gray-600 hover:text-gray-900 transition-colors">Pricing</a>
+            <a href="#pricing" className="text-gray-600 hover:text-gray-900 transition-colors">Ambassadors</a>
             <a href="#support" className="text-gray-600 hover:text-gray-900 transition-colors">Support</a>
           </nav>
           
@@ -48,7 +48,7 @@ export function Header() {
             <nav className="flex flex-col space-y-4">
               <a href="#features" className="text-gray-600 hover:text-gray-900 transition-colors">Features</a>
               <a href="#how-it-works" className="text-gray-600 hover:text-gray-900 transition-colors">How it Works</a>
-              <a href="#pricing" className="text-gray-600 hover:text-gray-900 transition-colors">Pricing</a>
+              <a href="#pricing" className="text-gray-600 hover:text-gray-900 transition-colors">Ambassadors</a>
               <a href="#support" className="text-gray-600 hover:text-gray-900 transition-colors">Support</a>
               <div className="flex flex-col space-y-2 pt-4">
                 <Button variant="ghost" className="text-gray-600 hover:text-gray-900 justify-start">
