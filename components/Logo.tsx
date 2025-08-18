@@ -103,8 +103,8 @@ export function Logo({ className = "", size = "md", showText = false }: LogoProp
         
         <div className="flex flex-col">
           <div className={`${textSizes[size]} text-gray-900 leading-tight`}>
-            <span className="text-[#FFD700]">Help</span>
-            <span className="text-[#87CEEB] ml-1">Hope</span>
+            <span className="text-[#FFD700]">Hope</span>
+            <span className="text-[#87CEEB] ml-1">Help</span>
           </div>
           <div className={`text-xs text-gray-600 ${size === 'sm' ? 'hidden' : ''}`}>
             Volunteer Platform

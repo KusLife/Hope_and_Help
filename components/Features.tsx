@@ -51,7 +51,7 @@ export function Features() {
             How{" "}
             <span className="relative">
               <span className="bg-gradient-to-r from-[#FFD700] to-[#FFC107] bg-clip-text text-transparent">
-                Help Hope
+                Hope & Help
               </span>
               <svg
                 className="absolute -bottom-2 left-0 w-full h-3"
